@@ -5,9 +5,9 @@ import org.springframework.web.bind.annotation.RestController;
 
 @RestController
 public class AppController {
-    @GetMapping("/data")
+    @GetMapping("/info")
     public String getData() {
-        return "message from k8";
+        return "App is up!!";
     }
 
     @GetMapping("/getError")
